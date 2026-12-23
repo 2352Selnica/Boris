@@ -1,0 +1,9 @@
+body { font-family: Arial, sans-serif; margin: 2rem; }
+header { border-bottom: 1px solid #ccc; margin-bottom: 1rem; }
+nav a { margin-right: 1rem; text-decoration: none; }
+.flashes { list-style: none; padding: 0; }
+.flashes .error { color: red; }
+.flashes .success { color: green; }
+table { border-collapse: collapse; width: 100%; margin-top: 1rem; }
+th, td { border: 1px solid #ddd; padding: 0.5rem; text-align: left; }
+th { background: #f4f4f4; }
