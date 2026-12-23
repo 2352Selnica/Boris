@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <title>E-UDI – Evidenca medicinskih pripomočkov</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>E-UDI – Evidenca medicinskih pripomočkov</h1>
+        <nav>
+            <a href="{{ url_for('main.index') }}">Domov</a>
+            <a href="{{ url_for('devices.list_devices') }}">Pripomočki</a>
+            <a href="{{ url_for('udi.scan') }}">Skeniranje UDI</a>
+        </nav>
+    </header>
+
+    <main>
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                <ul class="flashes">
+                    {% for category, message in messages %}
+                        <li class="{{ category }}">{{ message }}</li>
+                    {% endfor %}
+                </ul>
+            {% endif %}
+        {% endwith %}
+
+        {% block content %}{% endblock %}
+    </main>
+</body>
+</html>
