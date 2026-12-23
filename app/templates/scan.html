@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Skeniranje UDI</h2>
+<form method="post">
+    <label for="raw_udi">Skenirajte ali vnesite UDI kodo:</label><br>
+    <input type="text" id="raw_udi" name="raw_udi" size="60" autofocus><br><br>
+    <button type="submit">Razčleni UDI</button>
+</form>
+{% endblock %}
