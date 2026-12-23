@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Dobrodošli v evidenci UDI</h2>
+<p>Izberite dejanje:</p>
+<ul>
+    <li><a href="{{ url_for('udi.scan') }}">Skeniranje UDI</a></li>
+    <li><a href="{{ url_for('devices.list_devices') }}">Pregled pripomočkov</a></li>
+</ul>
+{% endblock %}
